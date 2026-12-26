@@ -22,7 +22,8 @@ def _get_markdown(value: Any) -> str:
     if value is None:
         return ""
     if isinstance(value, str):
-        return value
+        # Crawl4AI returns a str subclass that FastAPI would send as {}.
+        return str(value)
     for attr in ("fit_markdown", "raw_markdown", "markdown"):
         attr_value = getattr(value, attr, None)
         if isinstance(attr_value, str) and attr_value:
