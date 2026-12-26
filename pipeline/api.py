@@ -13,7 +13,7 @@ class CrawlRequest(BaseModel):
 
 
 app = FastAPI(
-    title="SchemaFlow Crawl4AI Worker",
+    title="CrawlSmith Crawl4AI Worker",
     description="HTTP wrapper for the browser crawler used by the GLM ingestion demo.",
     version="0.1.0",
 )

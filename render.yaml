@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: schemaflow-crawl-worker
+    name: crawlsmith-crawl-worker
     runtime: python
     rootDir: pipeline
     plan: free

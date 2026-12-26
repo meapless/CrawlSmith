@@ -36,7 +36,7 @@ export default function LoginPage() {
     <main className="shell" style={{ maxWidth: 520 }}>
       <form className="card grid" onSubmit={submit}>
         <div>
-          <p className="muted" style={{ fontWeight: 700 }}>SCHEMAFLOW AUTH</p>
+          <p className="muted" style={{ fontWeight: 700 }}>CRAWLSMITH AUTH</p>
           <h1>Sign in to your sandbox</h1>
           <p className="muted">Records are scoped to your Supabase Auth user via RLS.</p>
         </div>

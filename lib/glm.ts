@@ -28,7 +28,7 @@ function buildPrompt(input: ExtractionInput) {
       ? input.customSchema.trim()
       : input.template.fieldGuide;
 
-  return `You are SchemaFlow, a GLM-powered data extraction agent.
+  return `You are CrawlSmith, a GLM-powered data extraction agent.
 
 Task:
 - Decide whether the supplied content contains useful data for the selected schema.

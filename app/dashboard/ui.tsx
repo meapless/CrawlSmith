@@ -101,7 +101,7 @@ export function DashboardClient({
       <header className="card" style={{ display: "flex", justifyContent: "space-between", gap: 16, flexWrap: "wrap" }}>
         <div>
           <p className="muted" style={{ fontWeight: 700 }}>SIGNED IN AS {email}</p>
-          <h1 style={{ marginBottom: 0 }}>SchemaFlow dashboard</h1>
+          <h1 style={{ marginBottom: 0 }}>CrawlSmith dashboard</h1>
           <p className="muted">Choose a schema, ingest messy content, and inspect GLM&apos;s structured JSON output.</p>
         </div>
         <div style={{ display: "flex", gap: 10, alignItems: "flex-start", flexWrap: "wrap" }}>

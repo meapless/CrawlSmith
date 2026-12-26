@@ -12,7 +12,7 @@ export default function HomePage() {
             Turn messy web pages into structured records.
           </h1>
           <p className="muted" style={{ fontSize: 18, lineHeight: 1.7, maxWidth: 640 }}>
-            SchemaFlow crawls public URLs, accepts raw text or images, asks GLM to normalize the messy content into a selected schema, deduplicates the result, and stores it as queryable JSON.
+            CrawlSmith crawls public URLs, accepts raw text or images, asks GLM to normalize the messy content into a selected schema, deduplicates the result, and stores it as queryable JSON.
           </p>
           <div style={{ display: "flex", gap: 12, marginTop: 28, flexWrap: "wrap" }}>
             <Link className="button" href="/dashboard">Open demo</Link>

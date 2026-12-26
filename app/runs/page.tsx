@@ -17,7 +17,7 @@ export default async function RunsPage() {
   return (
     <main className="shell">
       <header className="card">
-        <p className="muted" style={{ fontWeight: 700 }}>SCHEMAFLOW RUNS</p>
+        <p className="muted" style={{ fontWeight: 700 }}>CRAWLSMITH RUNS</p>
         <h1>Ingestion runs</h1>
         <p className="muted">Audit crawl, GLM model, token count, status, and error details.</p>
         <Link className="button secondary" href="/dashboard">Back to dashboard</Link>

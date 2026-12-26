@@ -17,7 +17,7 @@ export default async function RecordsPage() {
   return (
     <main className="shell">
       <header className="card">
-        <p className="muted" style={{ fontWeight: 700 }}>SCHEMAFLOW RECORDS</p>
+        <p className="muted" style={{ fontWeight: 700 }}>CRAWLSMITH RECORDS</p>
         <h1>Extracted records</h1>
         <p className="muted">Every row is scoped to your Supabase Auth user through RLS.</p>
         <Link className="button secondary" href="/dashboard">Back to dashboard</Link>
